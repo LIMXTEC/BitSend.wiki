@@ -1,0 +1,2 @@
+Bitsend Masternodes
+Masternode is a system, in which proof-of-work generated block rewards get splits into two parts, one goes to miner and one goes to investors, who invested in bitsend and holding 25000 BSD.
